@@ -3,18 +3,16 @@
   <img src="assets/header-light.svg" alt="Krishnakumar B, LLM inference and C++ systems">
 </picture>
 
-I build C++ and Python tools around machine learning models: local inference, quantization, and checks that show when a training run has stopped learning.
-
-My focus is LLM inference and ML systems.
+I build C++ and Python tools around machine learning models: local inference, quantization, and checks that show when a training run has stopped learning. I like bugs where the program gives a wrong answer without an error.
 
 ## Projects
 
-<a href="https://github.com/krishnakumarbhat/fdv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/fdv-dark.svg"><img src="assets/fdv-light.svg" width="270" alt="fdv"></picture></a>
-<a href="https://github.com/krishnakumarbhat/rlvr-audit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rlvr-audit-dark.svg"><img src="assets/rlvr-audit-light.svg" width="270" alt="rlvr-audit"></picture></a>
-<a href="https://github.com/krishnakumarbhat/ArchiMind"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/archimind-dark.svg"><img src="assets/archimind-light.svg" width="270" alt="ArchiMind"></picture></a>
-<a href="https://github.com/krishnakumarbhat/VIGIL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vigil-dark.svg"><img src="assets/vigil-light.svg" width="270" alt="VIGIL"></picture></a>
-<a href="https://github.com/krishnakumarbhat/AriaLM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/arialm-dark.svg"><img src="assets/arialm-light.svg" width="270" alt="AriaLM"></picture></a>
-<a href="https://github.com/krishnakumarbhat/zero-abstraction-build-it-all"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zero-dark.svg"><img src="assets/zero-light.svg" width="270" alt="zero-abstraction-build-it-all"></picture></a>
+<a href="https://github.com/krishnakumarbhat/fdv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/fdv-dark.svg"><img src="assets/fdv-light.svg" width="32%" alt="fdv"></picture></a>
+<a href="https://github.com/krishnakumarbhat/rlvr-audit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rlvr-audit-dark.svg"><img src="assets/rlvr-audit-light.svg" width="32%" alt="rlvr-audit"></picture></a>
+<a href="https://github.com/krishnakumarbhat/ArchiMind"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/archimind-dark.svg"><img src="assets/archimind-light.svg" width="32%" alt="ArchiMind"></picture></a>
+<a href="https://github.com/krishnakumarbhat/VIGIL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vigil-dark.svg"><img src="assets/vigil-light.svg" width="32%" alt="VIGIL"></picture></a>
+<a href="https://github.com/krishnakumarbhat/AriaLM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/arialm-dark.svg"><img src="assets/arialm-light.svg" width="32%" alt="AriaLM"></picture></a>
+<a href="https://github.com/krishnakumarbhat/zero-abstraction-build-it-all"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zero-dark.svg"><img src="assets/zero-light.svg" width="32%" alt="zero-abstraction-build-it-all"></picture></a>
 
 - **[fdv](https://github.com/krishnakumarbhat/fdv)**: a Linux command line tool that finds your photos from a sentence, using MobileCLIP, ONNX Runtime and a CLIP tokenizer I wrote in C++20.
 - **[rlvr-audit](https://github.com/krishnakumarbhat/rlvr-audit)**: reads the reward log of a GRPO-style run and names the prompts that give no learning signal. `pip install rlvr-audit`
@@ -36,7 +34,11 @@ I analysed two bugs in how quantized and typed ONNX models are handled, and I am
 
 ## Tools I use
 
-C++20, C, Python, PyTorch, ONNX Runtime, llama.cpp, OpenCV, CMake, Docker, Linux
+| | |
+|---|---|
+| **Languages** | C++20, C, Python |
+| **Models and inference** | PyTorch, ONNX Runtime, llama.cpp, OpenCV |
+| **Build and run** | CMake, Docker, Linux |
 
 ## Contributions
 
