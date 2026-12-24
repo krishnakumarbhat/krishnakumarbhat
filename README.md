@@ -1,64 +1,50 @@
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73928744/182041587-527d010a-80d3-4b57-bd99-c2be13c1a516.png" alt="Header Image" />
-  <br/>
-  <br/>
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?lines=Machine+Learning+Scientist+%F0%9F%A4%96;Systems+Engineer+%E2%9A%99%EF%B8%8F;Core+ML+%26+C%2B%2B+%F0%9F%92%BB;No+Wrappers.+Pure+Math+%E2%9C%A8" alt="Typing SVG" />
-  </a>
-  <h2>Building foundational systems. No wrappers. Pure math & engineering.</h2>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Krishnakumar B, LLM inference and C++ systems">
+</picture>
 
-## Hi 👋, I'm [Krishna!](https://x.com/krishnak590856) and welcome to my dev space.
+I build C++ and Python tools around machine learning models: local inference, quantization, and checks that show when a training run has stopped learning.
 
-I build machine learning algorithms, compiler infrastructure, and high-performance systems from the ground up. My engineering philosophy is simple: understand the stack from the hardware execution to the mathematical primitives. No bloated abstractions. No black boxes. Just optimal Time/Space complexity, rigorous system design, and clean C++/Python.
+I am looking for work in LLM inference and ML systems.
 
-<div align="left">
-  <img src="https://count.getloli.com/get/@krishnakumarbhat.github.readme" alt="Profile Views" />
-</div>
-<br/>
+## Projects
 
-<div align="left">
-  <a href="https://twitter.com/krishnak590856" target="_blank"><img alt="X (Twitter)" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/krishnakumarbb" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://leetcode.com/u/bhatkrishnakumar" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" /></a>
-</div>
+<a href="https://github.com/krishnakumarbhat/fdv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/fdv-dark.svg"><img src="assets/fdv-light.svg" width="270" alt="fdv"></picture></a>
+<a href="https://github.com/krishnakumarbhat/rlvr-audit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rlvr-audit-dark.svg"><img src="assets/rlvr-audit-light.svg" width="270" alt="rlvr-audit"></picture></a>
+<a href="https://github.com/krishnakumarbhat/ArchiMind"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/archimind-dark.svg"><img src="assets/archimind-light.svg" width="270" alt="ArchiMind"></picture></a>
+<a href="https://github.com/krishnakumarbhat/VIGIL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vigil-dark.svg"><img src="assets/vigil-light.svg" width="270" alt="VIGIL"></picture></a>
+<a href="https://github.com/krishnakumarbhat/AriaLM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/arialm-dark.svg"><img src="assets/arialm-light.svg" width="270" alt="AriaLM"></picture></a>
+<a href="https://github.com/krishnakumarbhat/zero-abstraction-build-it-all"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zero-dark.svg"><img src="assets/zero-light.svg" width="270" alt="zero-abstraction-build-it-all"></picture></a>
 
----
+- **[fdv](https://github.com/krishnakumarbhat/fdv)**: a Linux command line tool that finds your photos from a sentence, using MobileCLIP, ONNX Runtime and a CLIP tokenizer I wrote in C++20.
+- **[rlvr-audit](https://github.com/krishnakumarbhat/rlvr-audit)**: reads the reward log of a GRPO-style run and names the prompts that give no learning signal. `pip install rlvr-audit`
+- **[ArchiMind](https://github.com/krishnakumarbhat/ArchiMind)**: parses a public repository with Tree-sitter, builds a graph of its code and draws the architecture from it. [Demo](https://archimind-latest.onrender.com/) (free hosting, the first load can be slow)
+- **[VIGIL](https://github.com/krishnakumarbhat/VIGIL)**: an OpenCV 5 vision loop that checks its own result and spends more compute only when the picture is unclear. My entry for the OpenCV AI Competition 2026.
+- **[AriaLM](https://github.com/krishnakumarbhat/AriaLM)**: a transformer with about 5 million parameters that writes music, with RoPE, grouped-query attention and a KV cache.
+- **[zero-abstraction-build-it-all](https://github.com/krishnakumarbhat/zero-abstraction-build-it-all)**: small versions of known programs, written to learn how they work: a shell and a web server in C, SQLite in Rust, Redis in Go.
 
-### 🔭 Infrastructure & Tooling (Looking for Contributors)
+## Open source
 
-* **[ArchiMind](https://github.com/krishnakumarbhat/ArchiMind):** A multi-agent system utilizing LangGraph and ChromaDB to parse complex codebases and autonomously generate chapter-wise architecture documentation, HLD/LLD, and Mermaid diagrams.
-* **[Graphite](https://github.com/krishnakumarbhat/Graphite):** A full-stack web UI design and preview tool featuring a React/ShadCN frontend and a FastAPI backend with dynamic component rendering capabilities.
-* **[Arashi Browser](https://github.com/krishnakumarbhat/Arashi-Browser):** A custom, high-performance web browser engineered for novel navigation paradigms and optimized rendering (Prototyped during a Google Hackathon).
+I analysed two bugs in how quantized and typed ONNX models are handled, and I am preparing a repair with a test for each. Nothing is merged yet.
 
-### 🧠 Core ML & "From Scratch" Systems
+- [microsoft/onnxruntime #34862](https://github.com/microsoft/onnxruntime/issues/34862): fusing Gemm into its int8 version ignores a wrong bias scale, so the result changes without an error.
+- [apache/tvm #21310](https://github.com/apache/tvm/issues/21310): the ONNX importer loses the number type of OneHot.
 
-* **[zero-abstraction-build-it-all](https://github.com/krishnakumarbhat/zero-abstraction-build-it-all):** Implementing core CS paradigms and ML primitives entirely from scratch in C, C++, and Rust. Zero library imports. Pure logic.
-* **[AriaLM](https://github.com/krishnakumarbhat/AriaLM):** A ~5M parameter LLaMA-style Transformer trained from scratch. Implements RoPE, Grouped Query Attention (GQA), SwiGLU, and RMSNorm for symbolic music generation.
-* **[chess_reinforce](https://github.com/krishnakumarbhat/chess_reinforce):** AlphaZero-inspired Chess AI built with a custom Transformer encoder and Policy Gradient self-play.
-* **[linux_sleep_driver](https://github.com/krishnakumarbhat/linux_sleep_driver):** System-level Bash utility for advanced suspend-then-hibernate power management directly interfacing with ACPID.
+<!-- AFTER A MERGE: put the pull request number in, remove this comment frame, and delete "Nothing is merged yet."
+- Merged in ONNX Runtime: [#NUMBER](https://github.com/microsoft/onnxruntime/pull/NUMBER), checks the bias scale before the int8 Gemm fusion.
+-->
 
----
+## Tools I use
 
-### ⚙️ The Stack
+C++20, C, Python, PyTorch, ONNX Runtime, llama.cpp, OpenCV, CMake, Docker, Linux
 
-* **Languages:** C, C++, Python, Rust
-* **ML & Compute:** PyTorch, TensorFlow, OpenCV, Scikit-Learn (Open Source Contributor)
-* **Architecture:** Hardware-Software Optimization, SIMD Abstractions, Multi-Agent Orchestration, Kernel/Driver level configurations
+## Contributions
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="28" height="28"/></a>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/krishnakumarbhat/krishnakumarbhat/output/contributions-dark.svg">
+  <img src="https://raw.githubusercontent.com/krishnakumarbhat/krishnakumarbhat/output/contributions-light.svg" alt="My GitHub contributions of the last year">
+</picture>
 
-<br/>
+## Contact
 
-<div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=krishnakumarbhat&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=radical" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishnakumarbhat&exclude_repo=KNN-Image-Classification&show_icons=true&hide_border=true&layout=compact&langs_count=6&theme=radical"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img align="center" src="https://readme-jokes.vercel.app/api?bgColor=%23073b4c&textColor=%2306d6a0&aColor=%2306d6a0&borderColor=%2306d6a0" alt="README Jokes">
-</div>
+Open an issue in any of my repositories, or write to me on [LinkedIn](https://linkedin.com/in/krishnakumarbb) or [X](https://x.com/krishnak590856).
