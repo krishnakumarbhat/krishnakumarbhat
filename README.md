@@ -5,7 +5,7 @@
 
 I build C++ and Python tools around machine learning models: local inference, quantization, and checks that show when a training run has stopped learning.
 
-I am looking for work in LLM inference and ML systems.
+My focus is LLM inference and ML systems.
 
 ## Projects
 
